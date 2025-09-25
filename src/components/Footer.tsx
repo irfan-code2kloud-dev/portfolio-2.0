@@ -13,7 +13,7 @@ const Footer: React.FC = () => {
   ];
 
   return (
-    <footer className="bg-card-light dark:bg-card-dark border-t border-gray-200 dark:border-gray-700">
+    <footer className="backdrop-blur-md bg-white/5 dark:bg-black/5 border-t border-white/10 dark:border-white/5">
       <div className="container-width py-12">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           {/* Copyright */}
@@ -67,7 +67,7 @@ const Footer: React.FC = () => {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            className="px-6 py-2 text-accent hover:text-blue-600 transition-colors font-medium"
+            className="px-6 py-2 backdrop-blur-sm bg-white/10 dark:bg-black/10 text-accent hover:text-blue-600 transition-all duration-300 font-medium border border-white/20 dark:border-white/10 rounded-lg hover:scale-105 shadow-lg"
           >
             Back to Top
           </motion.button>
